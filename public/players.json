@@ -1,0 +1,122 @@
+[
+  {
+    "player_image": "https://i.ibb.co.com/3ymH1hFT/images.jpg",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "player_role": "Batsman (Captain)",
+    "player_rating": 9.0,
+    "batting_style": "Left-Handed",
+    "bowling_style": "Right-Arm Offbreak",
+    "player_price": 1200000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/M3bmqCq/Mohammad-Naim-1757681610322.webp",
+    "player_name": "Mohammad Naim",
+    "player_country": "Bangladesh",
+    "player_role": "Batsman",
+    "player_rating": 8.7,
+    "batting_style": "Left-Handed",
+    "bowling_style": "Right-Arm Offbreak",
+    "player_price": 900000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/pBnFF22D/70206.jpg",
+    "player_name": "Tanzid Hasan Tamim",
+    "player_country": "Bangladesh",
+    "player_role": "Batsman",
+    "player_rating": 8.5,
+    "batting_style": "Right-Handed",
+    "bowling_style": "None",
+    "player_price": 850000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/4ZDkTGmw/cats-392.jpg",
+    "player_name": "Andre Russell",
+    "player_country": "West Indies",
+    "player_role": "All-Rounder",
+    "player_rating": 9.3,
+    "batting_style": "Right-Handed",
+    "bowling_style": "Right-Arm Fast-Medium",
+    "player_price": 2000000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/27zQ5wGK/sunil-narine.jpg",
+    "player_name": "Sunil Narine",
+    "player_country": "West Indies",
+    "player_role": "Bowling All-Rounder",
+    "player_rating": 9.0,
+    "batting_style": "Left-Handed",
+    "bowling_style": "Right-Arm Offbreak",
+    "player_price": 1800000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/GQdSj3pk/551-camedia.png",
+    "player_name": "Mahedi Hasan",
+    "player_country": "Bangladesh",
+    "player_role": "All-Rounder",
+    "player_rating": 8.2,
+    "batting_style": "Right-Handed",
+    "bowling_style": "Right-Arm Offbreak",
+    "player_price": 700000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/zWcdx3vk/images-1.jpg",
+    "player_name": "James Vince",
+    "player_country": "England",
+    "player_role": "Batsman",
+    "player_rating": 8.0,
+    "batting_style": "Right-Handed",
+    "bowling_style": "Right-Arm Medium",
+    "player_price": 1100000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/Y4dqz51Q/545-camedia.png",
+    "player_name": "Litton Das",
+    "player_country": "Bangladesh",
+    "player_role": "Wicket-Keeper Batsman",
+    "player_rating": 8.4,
+    "batting_style": "Right-Handed",
+    "bowling_style": "None",
+    "player_price": 1000000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/mFyr1xqf/images.webp",
+    "player_name": "Khushdil Shah",
+    "player_country": "Pakistan",
+    "player_role": "Middle Order Batsman",
+    "player_rating": 8.1,
+    "batting_style": "Left-Handed",
+    "bowling_style": "Slow Left-Arm Orthodox",
+    "player_price": 750000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/Lh9YsSZY/image-220962-1730732615.webp",
+    "player_name": "Johnson Charles",
+    "player_country": "West Indies",
+    "player_role": "Batsman",
+    "player_rating": 7.9,
+    "batting_style": "Right-Handed",
+    "bowling_style": "None",
+    "player_price": 650000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/PsXb9hr7/images-2.jpg",
+    "player_name": "Sediqullah Atal",
+    "player_country": "Afghanistan",
+    "player_role": "Batsman",
+    "player_rating": 7.5,
+    "batting_style": "Left-Handed",
+    "bowling_style": "None",
+    "player_price": 500000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/23RL9tHr/54628.webp",
+    "player_name": "Fazle Mahmud",
+    "player_country": "Bangladesh",
+    "player_role": "Batting All-Rounder",
+    "player_rating": 7.8,
+    "batting_style": "Left-Handed",
+    "bowling_style": "Slow Left-Arm Orthodox",
+    "player_price": 600000
+  }
+]
